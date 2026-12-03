@@ -31,32 +31,10 @@
 
 ## 精选项目
 
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/zzyyyds88/PowerBarRations">
-        <img width="400" alt="PowerBarRations" src="https://github-readme-stats.vercel.app/api/pin/?username=zzyyyds88&repo=PowerBarRations&bg_color=0B1220&title_color=22D3EE&icon_color=0EA5E9&text_color=C9D1D9&border_color=1E3A5F" />
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/zzyyyds88/pushhub">
-        <img width="400" alt="PushHub" src="https://github-readme-stats.vercel.app/api/pin/?username=zzyyyds88&repo=pushhub&bg_color=0B1220&title_color=22D3EE&icon_color=0EA5E9&text_color=C9D1D9&border_color=1E3A5F" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/zzyyyds88/sextant">
-        <img width="400" alt="Sextant" src="https://github-readme-stats.vercel.app/api/pin/?username=zzyyyds88&repo=sextant&bg_color=0B1220&title_color=22D3EE&icon_color=0EA5E9&text_color=C9D1D9&border_color=1E3A5F" />
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/zzyyyds88/dsh-remote-node-harness">
-        <img width="400" alt="DSH RemoteNodeHarness" src="https://github-readme-stats.vercel.app/api/pin/?username=zzyyyds88&repo=dsh-remote-node-harness&bg_color=0B1220&title_color=22D3EE&icon_color=0EA5E9&text_color=C9D1D9&border_color=1E3A5F" />
-      </a>
-    </td>
-  </tr>
-</table>
+| 🧱 基础设施 | 🧰 工具链 |
+| :--- | :--- |
+| **[PowerBarRations](https://github.com/zzyyyds88/PowerBarRations)**<br>所有客户端，共用一套模型名。`model` 就是路由键，车道决定先试谁、失败换谁。<br><img alt="lang" src="https://img.shields.io/github/languages/top/zzyyyds88/PowerBarRations?style=flat-square&color=22D3EE&labelColor=0B1220" /> <img alt="stars" src="https://img.shields.io/github/stars/zzyyyds88/PowerBarRations?style=flat-square&color=0EA5E9&labelColor=0B1220" /> <img alt="license" src="https://img.shields.io/github/license/zzyyyds88/PowerBarRations?style=flat-square&color=22D3EE&labelColor=0B1220" /> | **[pushhub](https://github.com/zzyyyds88/pushhub)**<br>23 个推送渠道聚合成一个鉴权入口，自动做主→备→紧急两级故障切换。<br><img alt="lang" src="https://img.shields.io/github/languages/top/zzyyyds88/pushhub?style=flat-square&color=22D3EE&labelColor=0B1220" /> <img alt="stars" src="https://img.shields.io/github/stars/zzyyyds88/pushhub?style=flat-square&color=0EA5E9&labelColor=0B1220" /> |
+| **[sextant](https://github.com/zzyyyds88/sextant)**<br>让电脑上的 agent 通过 CLI 操作 Android：看屏、点击、输入、读回，KernelSU 模块 + 零 root APK。<br><img alt="lang" src="https://img.shields.io/github/languages/top/zzyyyds88/sextant?style=flat-square&color=22D3EE&labelColor=0B1220" /> <img alt="stars" src="https://img.shields.io/github/stars/zzyyyds88/sextant?style=flat-square&color=0EA5E9&labelColor=0B1220" /> | **[dsh-remote-node-harness](https://github.com/zzyyyds88/dsh-remote-node-harness)**<br>把远程 Linux 接进 DeepSeek Harness，当本地工作区用：大脑在远端，工具层零改动。<br><img alt="lang" src="https://img.shields.io/github/languages/top/zzyyyds88/dsh-remote-node-harness?style=flat-square&color=22D3EE&labelColor=0B1220" /> <img alt="stars" src="https://img.shields.io/github/stars/zzyyyds88/dsh-remote-node-harness?style=flat-square&color=0EA5E9&labelColor=0B1220" /> |
 
 **还有这些**
 
@@ -72,12 +50,12 @@
 ## 数据
 
 <p align="center">
-  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=zzyyyds88&show_icons=true&include_all_commits=true&bg_color=0B1220&title_color=22D3EE&icon_color=0EA5E9&text_color=C9D1D9&border_color=1E3A5F" />
-  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zzyyyds88&layout=compact&langs_count=8&bg_color=0B1220&title_color=22D3EE&text_color=C9D1D9&border_color=1E3A5F" />
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=zzyyyds88&hide_border=true&background=0B1220&ring=22D3EE&fire=0EA5E9&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=1E3A5F" />
 </p>
 
 <p align="center">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=zzyyyds88&hide_border=true&background=0B1220&ring=22D3EE&fire=0EA5E9&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=1E3A5F" />
+  <img alt="followers" src="https://img.shields.io/github/followers/zzyyyds88?style=for-the-badge&color=0EA5E9&labelColor=0B1220" />
+  <img alt="last commit" src="https://img.shields.io/github/last-commit/zzyyyds88/PowerBarRations?style=for-the-badge&color=22D3EE&labelColor=0B1220" />
 </p>
 
 ---
